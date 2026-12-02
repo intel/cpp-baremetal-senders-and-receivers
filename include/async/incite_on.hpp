@@ -179,6 +179,7 @@ namespace _incite_on {
 template <typename Name>
 class trigger_scheduler
     : public trigger_mgr::scheduler<trigger_scheduler<Name>, Name,
+                                    trigger_mgr::stoppable,
                                     trigger_mgr::queue_at_back> {
     [[nodiscard]] friend constexpr auto operator==(trigger_scheduler,
                                                    trigger_scheduler)
